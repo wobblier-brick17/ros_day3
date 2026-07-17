@@ -1,0 +1,13 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/bnmit/ros_day3/build/simple_mobile_robot",
+        "/home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/bnmit/ros_day3/build/simple_mobile_robot",
+        "/home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}

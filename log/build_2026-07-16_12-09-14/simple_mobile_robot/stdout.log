@@ -1,0 +1,29 @@
+running develop
+running egg_info
+creating simple_mobile_robot.egg-info
+writing simple_mobile_robot.egg-info/PKG-INFO
+writing dependency_links to simple_mobile_robot.egg-info/dependency_links.txt
+writing entry points to simple_mobile_robot.egg-info/entry_points.txt
+writing requirements to simple_mobile_robot.egg-info/requires.txt
+writing top-level names to simple_mobile_robot.egg-info/top_level.txt
+writing manifest file 'simple_mobile_robot.egg-info/SOURCES.txt'
+reading manifest file 'simple_mobile_robot.egg-info/SOURCES.txt'
+writing manifest file 'simple_mobile_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages/simple-mobile-robot.egg-link (link to .)
+Installing robot script to /home/bnmit/ros_day3/install/simple_mobile_robot/lib/simple_mobile_robot
+
+Installed /home/bnmit/ros_day3/build/simple_mobile_robot
+running symlink_data
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/ament_index
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/ament_index/resource_index
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/ament_index/resource_index/packages
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/resource/simple_mobile_robot -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/ament_index/resource_index/packages
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/package.xml -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/launch
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/launch/display.launch.py -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/launch
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/launch/gazebo.launch.py -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/launch
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/urdf
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/urdf/simple_mobile_robot.urdf -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/urdf
+creating /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/rviz
+symbolically linking /home/bnmit/ros_day3/build/simple_mobile_robot/rviz/simple_mobile_robot.rviz -> /home/bnmit/ros_day3/install/simple_mobile_robot/share/simple_mobile_robot/rviz

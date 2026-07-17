@@ -1,0 +1,17 @@
+[0.670s] Invoking command in '/home/bnmit/ros_day3/build/simple_mobile_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/bnmit/ros_day3/build/simple_mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/bnmit/ros_day3/build/simple_mobile_robot/build --no-deps symlink_data
+[0.835s] running develop
+[0.935s] running egg_info
+[0.943s] writing simple_mobile_robot.egg-info/PKG-INFO
+[0.944s] writing dependency_links to simple_mobile_robot.egg-info/dependency_links.txt
+[0.946s] writing entry points to simple_mobile_robot.egg-info/entry_points.txt
+[0.947s] writing requirements to simple_mobile_robot.egg-info/requires.txt
+[0.947s] writing top-level names to simple_mobile_robot.egg-info/top_level.txt
+[0.965s] reading manifest file 'simple_mobile_robot.egg-info/SOURCES.txt'
+[0.966s] writing manifest file 'simple_mobile_robot.egg-info/SOURCES.txt'
+[0.975s] running build_ext
+[0.975s] Creating /home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages/simple-mobile-robot.egg-link (link to .)
+[0.976s] Installing robot script to /home/bnmit/ros_day3/install/simple_mobile_robot/lib/simple_mobile_robot
+[0.976s] 
+[0.976s] Installed /home/bnmit/ros_day3/build/simple_mobile_robot
+[0.976s] running symlink_data
+[0.993s] Invoked command in '/home/bnmit/ros_day3/build/simple_mobile_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/bnmit/ros_day3/build/simple_mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bnmit/ros_day3/install/simple_mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/bnmit/ros_day3/build/simple_mobile_robot/build --no-deps symlink_data
